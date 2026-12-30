@@ -1,13 +1,24 @@
 # NovaNote
 
-**Chat, issue tracking, docs and HR in one workspace, with AI built in.** Made for small teams that want one tool instead of four.
+**A self-hosted team workspace: chat, issue tracking, collaborative docs, HR and AI on one data model.**
 
-- **Chat** in channels and threads, with calls
-- **Track issues** without leaving the conversation
-- **Write docs together**, with edits syncing live
-- **Search** everything in one place
+- **Chat** in channels and threads, with calls over LiveKit WebRTC
+- **Issues** that link directly to messages and documents
+- **Docs** edited together, with Yjs CRDTs merging concurrent changes
+- **Search** across every module, powered by Elasticsearch
 
-The core of NovaNote is developed in private repositories.
+## Repositories
+
+| Repository | What it is |
+| :-- | :-- |
+| [**NovaNote-LIVE-SERVICE**](https://github.com/novanote-app/NovaNote-LIVE-SERVICE) | The platform: web and desktop apps, plugins, data models and backend services |
+| [**Novanote-Cloud**](https://github.com/novanote-app/Novanote-Cloud) | Self-hosting with Docker Compose, Kubernetes or Helm |
+
+The other repositories are earlier versions and experiments.
+
+## Built on open source
+
+NovaNote is built on the [Huly platform](https://github.com/hcengineering/platform), under the Eclipse Public License 2.0.
 
 ---
 
